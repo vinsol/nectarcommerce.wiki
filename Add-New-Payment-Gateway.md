@@ -100,6 +100,8 @@ We documented the steps to add any **new payment gateway** as:
     
     _**Note**_ `new-payment-gateway-name` is used to find the template while displaying payment methods view, so this also have to be same as payment gateway name as stored in DB.
 
+1. Payment Methods can be enabled/disabled from _Settings_
+
 *Refer web/templates/admin/checkout/payment.braintree.html.eex* and not **braintree**
 
 You can also refer for final changes at once at [[New Payment Gateway] Minimal Payment Gateway Integration #23](https://github.com/vinsol/nectarcommerce/pull/23/files)
