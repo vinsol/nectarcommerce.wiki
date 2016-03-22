@@ -29,5 +29,6 @@ All the shipping_methods which are applicable & respond with in allowed wait tim
     ```
 
 1. Add the new_shipping_method in DB `%{name: "new_shipping_method", enabled: true}`
+  1. Shipping Methods can be enabled/disabled from _Settings_
 
 **Note:** the configuration key should be same as name of added shipping_method in DB or vice-versa.
