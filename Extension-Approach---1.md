@@ -6,6 +6,8 @@
 - extensions
   - 3rd Party code to add / enhance Nectar features
   - e.g. favorite_products
+- user_app (no currently implemented in this approach but can be easily added)
+  - Setup a forward to Nectar.Router
 
 Dependency Graph
 ================
@@ -308,4 +310,3 @@ Run `cd apps/nectar && iex -S mix phoenix.server` and try
 5. Change directory to ```cd apps/nectar``` and run ```npm install``` and ```bower install```.
 5. And start the phoenix server with ```mix phoenix.server ```.
 6. Visit localhost:4000/favorites to see the extension in action.
-
