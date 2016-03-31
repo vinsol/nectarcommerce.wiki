@@ -73,12 +73,12 @@ Regular Mix project with
 
     ```elixir
     defmodule ExtensionsManager.ExtendProduct do
-      use ExtensionsManager.Extension
+      use ExtensionsManager.ModelExtension
       use FavoriteProducts.NectarExtension, install: "products"
     end
 
     defmodule ExtensionsManager.ExtendUser do
-      use ExtensionsManager.Extension
+      use ExtensionsManager.ModelExtension
       use FavoriteProducts.NectarExtension, install: "users"
     end
 
@@ -102,7 +102,7 @@ Nectar
 
 _**Changes in Nectar to enable and hook the extensions through `extensions_manager`**_
 
-- web/web.ex
+- [web/web.ex](https://github.com/vinsol/nectarcommerce/blob/extension/approach-1/apps/nectar/web/web.ex)
   - model definition is enhanced to include `use Extensions` to enable the discovery of extensions through `extensions_manager`
   - router definition is enhanced to be aware of more routes as registered in `ExtensionsManager.Router` through `extensions_manager`
 
@@ -140,7 +140,7 @@ _**Changes in Nectar to enable and hook the extensions through `extensions_manag
     end
     ```
 
-- web/router.ex
+- [web/router.ex](https://github.com/vinsol/nectarcommerce/blob/extension/approach-1/apps/nectar/web/router.ex)
   - Mounts registered routes from extensions using `ExtensionsManager.Router.mount`
 
       ```elixir
