@@ -1,3 +1,5 @@
+## Local
+
 - Clone the NectarCommerce Github Repo
   - `git clone https://github.com/vinsol/nectarcommerce.git`
 - Checkout `gh-pages` branch, a [Jekyll Static Site Generator Project](https://jekyllrb.com/)
@@ -10,3 +12,8 @@
   - `jekyll serve --watch --port 5000`
 - Check Blog AT `http://localhost:5000/nectarcommerce/`
 - Start Playing with what you see
+
+## Github
+
+- View the <>.md file on Github
+- Presentation is beautiful for Review :)
